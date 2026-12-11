@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+build/
+dist/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+
+.cache/
+.vscode/
+.DS_Store
+__pycache__/
+*.pyc
+.clangd
+.codex/
